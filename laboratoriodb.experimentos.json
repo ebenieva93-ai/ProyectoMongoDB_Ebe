@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "68ae7eb44f48e442c3a50b15"
+  },
+  "titulo": "Detector de acidez con repollo",
+  "materiales": [
+    "repollo morado",
+    "agua caliente",
+    "limón",
+    "jabón"
+  ],
+  "categoria": "química",
+  "nivel": "fácil",
+  "duracion_minutos": 30,
+  "resultado": "Cambio de color según el pH de las sustancias"
+},
+{
+  "_id": {
+    "$oid": "68ae7f034f48e442c3a50b17"
+  },
+  "titulo": "Cristales de sal",
+  "materiales": [
+    "agua",
+    "sal",
+    "hilo",
+    "vaso"
+  ],
+  "categoria": "física",
+  "nivel": "medio",
+  "duracion_minutos": 1440,
+  "resultado": "Formación de cristales visibles en el hilo"
+},
+{
+  "_id": {
+    "$oid": "68ae7f204f48e442c3a50b19"
+  },
+  "titulo": "Volcán casero",
+  "materiales": [
+    "bicarbonato",
+    "vinagre",
+    "colorante rojo",
+    "recipiente"
+  ],
+  "categoria": "química",
+  "nivel": "fácil",
+  "duracion_minutos": 10,
+  "resultado": "Reacción efervescente simulando una erupción"
+}]
